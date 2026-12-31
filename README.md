@@ -1,6 +1,6 @@
 <h1 align="center">SyLink</h1>
 <p align="center"><strong>Share one Windows desktop with up to four guests.<br>Or send a folder without showing your screen.</strong></p>
-<p align="center"><a href="https://github.com/JohnSmithyyyy/SyLink/releases/latest/download/SyLink.exe"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/SyLink/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/sylink.mp4">17-second teaser (MP4)</a></p>
+<p align="center"><a href="https://github.com/SyFxDev/SyLink/releases/latest/download/SyLink.exe"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SyLink/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/sylink.mp4">17-second teaser (MP4)</a></p>
 
 <p align="center"><img src="media/sylink.gif" width="800" alt="A host approves Mia, four people work on one screen and Mia accepts a file without a desktop session."></p>
 

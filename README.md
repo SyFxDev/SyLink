@@ -1,8 +1,34 @@
 <h1 align="center">SyLink</h1>
 <p align="center"><strong>Share one Windows desktop with up to four guests.<br>Or send a folder without showing your screen.</strong></p>
-<p align="center"><a href="https://github.com/SyFxDev/SyLink/releases/latest/download/SyLink.exe"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SyLink/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/sylink.mp4">17-second teaser (MP4)</a></p>
+<p align="center"><a href="https://github.com/SyFxDev/SyLink/releases/latest/download/SyLink.exe"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SyLink/releases/latest">Release notes</a></p>
 
-<p align="center"><img src="media/sylink.gif" width="800" alt="A host approves Mia, four people work on one screen and Mia accepts a file without a desktop session."></p>
+## Watch SyLink with Syra
+
+These three short demos use sample names and addresses to illustrate a session. Select a cover to play it on syfx.dev.
+
+### Meet SyLink · 0:18
+
+[![Copy the host address, request access and approve a friend on a second PC.](media/meet.jpg)](https://syfx.dev/sylink/?intro=meet#demo)
+
+Copy the host address, request access and approve a friend on a second PC.
+
+[Play](https://syfx.dev/sylink/?intro=meet#demo) · [Widescreen MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Meet-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Meet-Vertical.mp4) · [Captions](media/meet.srt)
+
+### Four cursors, one edit · 0:16
+
+[![Point to the right clip and take turns moving it on one shared desktop.](media/cursors.jpg)](https://syfx.dev/sylink/?intro=cursors#demo)
+
+Point to the right clip and take turns moving it on one shared desktop.
+
+[Play](https://syfx.dev/sylink/?intro=cursors#demo) · [Widescreen MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Four-Cursors-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Four-Cursors-Vertical.mp4) · [Captions](media/cursors.srt)
+
+### Send a folder privately · 0:17
+
+[![Receive a project in Downloads while your desktop stays private.](media/files.jpg)](https://syfx.dev/sylink/?intro=files#demo)
+
+Receive a project in Downloads while your desktop stays private.
+
+[Play](https://syfx.dev/sylink/?intro=files#demo) · [Widescreen MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Files-Only-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/SyLink/releases/download/v0.7.4/SyLink-Files-Only-Vertical.mp4) · [Captions](media/files.srt)
 
 ## Start a session
 
